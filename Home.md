@@ -1,8 +1,6 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h3>✅ <strong>API 정리 표 (User, Ranking, GuestHouse, Coupon Controller)</strong></h3>
-<p>🚀 <strong>각 <code inline="">Controller</code>에서 제공하는 API를 표로 정리했어!</strong><br>
-📌 <strong>HTTP 메서드, 엔드포인트, 설명을 포함</strong></p>
 <hr>
 <h2><strong>🔥 API 전체 목록 (표 정리)</strong></h2>
 
