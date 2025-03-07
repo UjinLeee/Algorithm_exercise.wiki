@@ -56,8 +56,6 @@ CouponController | GET | /coupons/getCouponsByUserId/{userId} | 사용자가 보
 <li><strong>API의 주요 역할을 설명</strong> → "이 API는 사용자가 게임을 진행하고, 랭킹을 기록하며 쿠폰을 얻을 수 있도록 합니다."</li>
 <li><strong>요청 예시와 응답 예시를 추가</strong> → (예: <code inline="">"GET /ranking/top3/1"</code> → <code inline="">TOP 3 플레이어 정보 반환</code>)</li>
 <li><strong>API 간 관계 설명</strong> → "유저가 게임을 하면 랭킹이 추가되고, 특정 랭킹을 기반으로 쿠폰을 받을 수도 있습니다."</li>
-</ol>
-<p>😊 <strong>이제 발표 자료에 API 정리한 표를 추가하고, 설명을 준비해보면 돼!</strong> 🚀<br>
-추가 질문이 있으면 알려줘! 🎤✨</p></body></html><!--EndFragment-->
+</ol></body></html><!--EndFragment-->
 </body>
 </html>
